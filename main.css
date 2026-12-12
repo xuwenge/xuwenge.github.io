@@ -1,11 +1,13 @@
-html, body {
+html,
+body {
     font-family: Arial, Helvetica, sans-serif;
     margin: 0;
     border: 0;
     padding: 0;
 }
 
-p, li {
+p,
+li {
     font-family: Arial, Helvetica, sans-serif;
     text-align: justify;
     margin: 0;
@@ -90,7 +92,8 @@ nav.navMenu .active {
     background-color: rgb(58, 58, 58);
 }
 
-input#menu, label {
+input#menu,
+label {
     display: none;
 }
 
@@ -125,21 +128,25 @@ a.papertitle {
     font-weight: 700;
 }
 
-i.fas, i.fab {
+i.fas,
+i.fab {
     font-size: 24px;
     color: rgb(37, 37, 37)
 }
 
-a:hover i.fas, a:hover i.fab {
+a:hover i.fas,
+a:hover i.fab {
     color: #f09228;
 }
 
-ul li i.fas, ul li i.fab {
+ul li i.fas,
+ul li i.fab {
     font-size: 24px;
     color: white
 }
 
-ul li a:hover i.fas, ul li a:hover i.fab {
+ul li a:hover i.fas,
+ul li a:hover i.fab {
     color: #f09228;
 }
 
@@ -176,6 +183,76 @@ article {
     float: left;
 }
 
+/* Publication layout */
+section.publication {
+    overflow: auto;
+    width: 45%;
+    margin-left: 27.5%;
+    margin-right: 27.5%;
+    margin-bottom: 1%;
+    margin-top: 1%;
+    box-sizing: border-box;
+    border-bottom: 1px solid #e5e5e5;
+    padding-bottom: 12px;
+}
+
+/* Consistent publication typography */
+.publication p {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    line-height: 1.5;
+    margin: 4px 0;
+    text-align: left;
+}
+
+/* Authors */
+.publication-authors {
+    font-weight: normal;
+}
+
+/* Publication title */
+.publication-title a {
+    font-size: inherit;
+    font-weight: 700;
+}
+
+/* Publication venue */
+.publication-venue {
+    font-style: italic;
+}
+
+/* DOI */
+.publication-doi-line {
+    overflow-wrap: anywhere;
+}
+
+.publication-doi {
+    font-size: inherit;
+    font-weight: normal;
+    color: #1772d0;
+}
+
+/* Publication links */
+.publication a {
+    font-size: inherit;
+    text-decoration: none;
+}
+
+/* PDF and video icons */
+.publication-links i.fas,
+.publication-links i.fab {
+    font-size: 18px;
+}
+
+/* Hover and keyboard focus */
+.publication a:hover,
+.publication a:focus-visible {
+    font-size: inherit;
+    color: #f09228;
+    text-decoration: underline;
+}
+
+
 .social-footer {
     padding: 1px;
     background: black;
@@ -202,61 +279,86 @@ footer li {
         margin-left: 22.5%;
         margin-right: 22.5%;
     }
+
+    section.publication {
+
+        overflow: auto;
+        width: 55%;
+        margin-left: 22.5%;
+        margin-right: 22.5%;
+    }
 }
 
 @media only screen and (min-width:800px) and (max-width: 1300px) {
-    
+
     .logo {
         width: 15%;
         background-color: black;
     }
-    
+
     .logo img {
         width: 50%;
         padding-left: 25%;
         padding-right: 25%;
     }
-    
+
     .collapsible-menu {
         width: 85%;
         background-color: black;
     }
-    
+
     section {
         width: 70%;
         margin-left: 13.5%;
         margin-right: 13.5%;
     }
 
-    
+    section.publication {
+
+        overflow: auto;
+        width: 70%;
+        margin-left: 13.5%;
+        margin-right: 13.5%;
+    }
+
 }
 
 @media only screen and (min-width:480px) and (max-width: 800px) {
-    
+
     .logo {
         width: 20%;
         background-color: black;
     }
-    
+
     .logo img {
         width: 50%;
         padding-left: 25%;
         padding-right: 25%;
     }
-    
+
     .collapsible-menu {
         width: 80%;
         background-color: black;
     }
-    
-    
+
+
     section {
         width: 80%;
         margin-left: 10%;
         margin-right: 10%;
     }
 
-    article, aside {
+
+    section.publication {
+
+        overflow: auto;
+        width: 80%;
+        margin-left: 10%;
+        margin-right: 10%;
+    }
+
+    article,
+    aside {
         width: 98%;
         padding-bottom: 1%;
         padding-left: 1%;
@@ -274,7 +376,7 @@ footer li {
 }
 
 @media only screen and (max-width:480px) {
-   
+
     .logo {
         width: 20%;
     }
@@ -315,9 +417,10 @@ footer li {
         max-height: 100%;
     }
 
-    nav.navMenu ul{
+    nav.navMenu ul {
         padding: 0;
     }
+
     nav.navMenu li {
         display: block;
         width: 100%;
@@ -343,7 +446,15 @@ footer li {
         margin-right: 5%;
     }
 
-    article, aside {
+    section.publication {
+        overflow: auto;
+        width: 90%;
+        margin-left: 5%;
+        margin-right: 5%;
+    }
+
+    article,
+    aside {
         width: 98%;
         padding-bottom: 1%;
         padding-left: 1%;
@@ -359,5 +470,3 @@ footer li {
         margin-right: auto;
     }
 }
-
-/*Things to do when I have more time (1)dark mode*/
