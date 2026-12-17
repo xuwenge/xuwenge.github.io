@@ -128,6 +128,12 @@ a.papertitle {
     font-weight: 700;
 }
 
+.papertitle {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+}
+
 i.fas,
 i.fab {
     font-size: 24px;
